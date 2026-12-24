@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0fabcdf9-d054-4e74-ab3c-120bcd6b2402
+
 # Lumen — Trading App
 
 A Flutter trading app with four features: watchlists, a live mock price feed, a buy/sell order ticket, and holdings with live P&L. There is no backend; every price comes from an in-app mock market feed.
